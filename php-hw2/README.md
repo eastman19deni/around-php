@@ -1,1 +1,1 @@
-# reminger-tg-bot
+# tg-bot
