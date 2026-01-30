@@ -1,5 +1,5 @@
 {
-  "name": "rek771/reminder-tg-bot",
+  "name": "deni/reminder-tg-bot",
   "description": "Бот, который напоминает в телегу о важных событиях",
   "require": {
     "php": ">=8.0",
